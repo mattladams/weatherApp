@@ -4,23 +4,62 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>weather-app</title>
+    <meta name="author" content="Matthew Adams">
+    <meta name="description" content="A simple weather application">
+    <title>Weather App</title>
   </head>
   <body>
-    <header>
-      <nav class="navbar bg-1 fg-2">
-        <div class="container">
-          <h1 class="havbar-brand">Weather App</h1>
+    <main class="container py-5">
+      <h1 class="text-center mb-4">Weather App</h1>
+
+      <div class="row justify-content-center mb-5">
+        <div class="col-md-6">
+          <div class="input-group">
+            <input type="text" class="form-control" placeholder="Enter a City...">
+            <button class="btn btn-primary">Search</button>
+          </div>
         </div>
-        <input type="search" enterkeyhint="Search City...">
-      </nav>
-      <br>
-    </header>
-    <main class="container text-center">
-      <h2>Edmonton, Canada</h2>
-      <img src="./node_modules/@meteocons/svg/monochrome/clear-day.svg" alt="clear sunny day">
-      <h3>Partly Cloudy</h3>
-      <p>Feels like 10°C</p>
+      </div>
+
+      <section class="text-center mb-5">
+        <h2>Edmonton, AB</h2>
+        <p>Monday, December 22</p>
+
+        <h1 class="display-1">-5°C</h1>
+        <h3>Partly Cloudy</h3>
+      </section>
+
+      <section class="row text-center g-3">
+        <div class="col-6 col-md-3">
+          <div class="card p-3">
+            <h5>Feels Like</h5>
+            <p>-8°C</p>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <div class="card p-3">
+            <h5>Humidity</h5>
+            <p>65%</p>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <div class="card p-3">
+            <h5>Wind Speed</h5>
+            <p>15 km/h</p>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <div class="card p-3">
+            <h5>Pressure</h5>
+            <p>1012 hPa</p>
+          </div>
+        </div>
+      </section>
     </main>
+
+    <script type="module" src="src/main.js"></script>
   </body>
 </html>
