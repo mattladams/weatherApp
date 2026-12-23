@@ -25,9 +25,14 @@ body {
 
 /* main */
 .main-content {
+  /*  */
 }
 
 .weather-statistics h3 {
   font-size: 1rem;
   color: var(--secondary-text);
+}
+
+.weather-statistics p {
+  font-size: 1.2rem;
 }
