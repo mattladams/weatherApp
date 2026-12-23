@@ -1,0 +1,33 @@
+:root {
+  font-family: Arial, sans-serif;
+  --bg-main: #080D2B;
+  --bg-secondary: #11113B;
+  --card-background: rgba(15, 20, 55, 0.65);
+  --card-border: rgba(255, 255, 255, 0.2);
+  --primary-text: #F1F3FF;
+  --secondary-text: #929BB8;
+  --accent-blue: #2684FF;
+  --accent-purple: #5515C9;
+}
+
+body {
+  margin: 0;
+  min-width: 20rem;
+  min-height: 100vh;
+  background-color: var(--bg-main);
+}
+
+/* header */
+.location-icon {
+  width: 1.4rem;
+  height: auto;
+}
+
+/* main */
+.main-content {
+}
+
+.weather-statistics h3 {
+  font-size: 1rem;
+  color: var(--secondary-text);
+}
